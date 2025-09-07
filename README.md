@@ -15,5 +15,5 @@ The player draws cards and tries to reach 21 without going over.
 - JavaScript  
 
 ## Demo
-👉 [Live Demo](https://username.github.io/blackjack-game/)  
+👉 [Live Demo](https://vashitva1356.github.io/-Blackjack-Game-/)  
 👉 [Source Code](https://github.com/Vashitva1356/-Blackjack-Game-.git)
